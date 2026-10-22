@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gregor Skok — Product Creator</title>
+<title>Gregor Skok — Program Manager</title>
+<meta name="robots" content="noindex">
 <meta name="description" content="Gregor Skok — Product Creator. From business aviation to luxury fleets to guest-experience software for hotels and cruise ships.">
 <meta name="theme-color" content="#07090f">
 <!-- Sharing preview (LinkedIn, Slack, WhatsApp). og:image and og:url must be absolute. -->
 <link rel="canonical" href="https://gregor2earth.github.io/">
 <meta property="og:url" content="https://gregor2earth.github.io/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Gregor Skok — Product Creator">
-<meta property="og:description" content="I turn needs and ideas into products people love. Aviation → mobility → hotels & cruise ships.">
+<meta property="og:title" content="Gregor Skok — Program Manager">
+<meta property="og:description" content="Program manager for complex, cross-functional delivery. Aviation → mobility → hotel &amp; cruise-ship platforms.">
 <meta property="og:image" content="https://gregor2earth.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,7 +24,7 @@
   (() => {
     const q = new URLSearchParams(location.search), get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
     const t = q.get('theme') || get('cv-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
-    const l = q.get('lang') || get('cv-lang') || ((navigator.language || '').toLowerCase().startsWith('sl') ? 'sl' : 'en');
+    const l = 'en';
     document.documentElement.lang = l === 'sl' ? 'sl' : 'en';
   })();
 </script>
@@ -368,6 +369,18 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
   #contact h2{margin-bottom:8px}
   .contact-line{margin-top:12px;font-size:11pt;color:var(--ink)}
 }
+#langSeg{display:none}
+/* mission fit (planet.html only) */
+.fit-intro{color:var(--mute);font-size:18px;margin:-24px 0 28px;max-width:720px}
+.fit{display:grid;gap:12px}
+.fit-row{display:grid;grid-template-columns:44px minmax(180px,.8fr) 1.6fr;gap:22px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 24px;position:relative;overflow:hidden;transition:border-color .3s,transform .3s}
+.fit-row::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(var(--green),var(--blue))}
+.fit-row:hover{border-color:var(--line2);transform:translateX(4px)}
+.fit-n{font-family:var(--mono);font-size:12px;color:var(--dim)}
+.fit-need{font-weight:600;color:var(--ink);font-size:17px}
+.fit-have{color:var(--body);font-size:15px;line-height:1.5;padding-left:22px;border-left:1px dashed var(--line2)}
+@media (max-width:720px){.fit-row{grid-template-columns:1fr;gap:6px;padding:16px 18px}.fit-n{display:none}.fit-have{padding-left:0;border-left:0}}
+@media print{.fit-row{break-inside:avoid;padding:8px 14px;gap:12px}.fit-need{font-size:10.5pt}.fit-have{font-size:9.5pt}.fit-intro{margin:0 0 8px;font-size:10pt}}
 </style>
 </head>
 <body>
@@ -375,7 +388,7 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
 <div id="glow"></div>
 
 <nav>
-  <a href="#about" data-i18n="nav1">About</a><a href="#journey" data-i18n="nav2">Journey</a><a href="#how" data-i18n="nav6">How I work</a><a href="#kit" data-i18n="nav3">Toolkit</a><a href="#education" data-i18n="nav4">Passport</a><a href="#contact" data-i18n="nav5">Contact</a>
+  <a href="#about" data-i18n="nav1">About</a><a href="#fit">Fit</a><a href="#journey" data-i18n="nav2">Journey</a><a href="#how" data-i18n="nav6">How I work</a><a href="#kit" data-i18n="nav3">Toolkit</a><a href="#education" data-i18n="nav4">Passport</a><a href="#contact" data-i18n="nav5">Contact</a>
   <span class="nav-track" aria-hidden="true"><i id="navFill"></i></span>
 </nav>
 <div class="ctrl">
@@ -389,10 +402,11 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
   <div class="wrap hero-in">
     <div class="portrait"><div><img src="photo.png" alt="Portrait of Gregor Skok"></div></div>
     <h1 class="name"><span class="row"><span>Gregor</span></span><span class="row"><span>Skok.</span></span></h1>
-    <p class="tag" id="tag"><span data-i18n="tag"><b>Product Creator.</b> I turn needs and ideas into</span> <span id="rot">products people love</span></p>
+    <p class="tag" id="tag"><span data-i18n="tag"><b>Program Manager.</b> I turn complex needs into</span> <span id="rot">clear deliverables</span></p>
     <div class="hero-meta">
       <span class="pill"><i>●</i> <span data-i18n="pill1">Ljubljana, Slovenia</span></span>
-      <span class="pill" data-i18n="pill2">Product · Project Manager</span>
+      <span class="pill" data-i18n="pill2">Program · Project · Product</span>
+      <span class="pill" data-i18n="pill3">Remote + office · EU</span>
     </div>
   </div>
     <div class="print-qr"><div><b data-i18n="qr1">Interactive version</b><br>gregor2earth.github.io</div><svg class="qr" viewBox="-2 -2 33 33" role="img" aria-label="QR code: gregor2earth.github.io"><rect x="-2" y="-2" width="33" height="33" fill="#fff"/><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM14 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM24 0h1v1h-1zM25 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM13 1h1v1h-1zM17 1h1v1h-1zM19 1h1v1h-1zM20 1h1v1h-1zM22 1h1v1h-1zM28 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM12 2h1v1h-1zM15 2h1v1h-1zM19 2h1v1h-1zM22 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM9 3h1v1h-1zM10 3h1v1h-1zM12 3h1v1h-1zM13 3h1v1h-1zM16 3h1v1h-1zM18 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM19 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h1v1h-1zM10 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM9 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM12 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM20 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM24 8h1v1h-1zM27 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM16 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM25 9h1v1h-1zM28 9h1v1h-1zM3 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM3 11h1v1h-1zM8 11h1v1h-1zM11 11h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM19 11h1v1h-1zM22 11h1v1h-1zM27 11h1v1h-1zM0 12h1v1h-1zM2 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM10 12h1v1h-1zM11 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM0 13h1v1h-1zM1 13h1v1h-1zM2 13h1v1h-1zM4 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM9 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM18 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM0 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM13 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM4 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM12 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM25 15h1v1h-1zM27 15h1v1h-1zM1 16h1v1h-1zM3 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM22 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM3 17h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM16 17h1v1h-1zM17 17h1v1h-1zM20 17h1v1h-1zM22 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM0 18h1v1h-1zM4 18h1v1h-1zM6 18h1v1h-1zM9 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM1 19h1v1h-1zM3 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM0 20h1v1h-1zM2 20h1v1h-1zM3 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM8 21h1v1h-1zM10 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM26 21h1v1h-1zM27 21h1v1h-1zM28 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM3 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM9 22h1v1h-1zM13 22h1v1h-1zM17 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM0 23h1v1h-1zM6 23h1v1h-1zM10 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM28 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM27 24h1v1h-1zM0 25h1v1h-1zM2 25h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM9 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM24 25h1v1h-1zM26 25h1v1h-1zM0 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM16 27h1v1h-1zM17 27h1v1h-1zM18 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM24 27h1v1h-1zM27 27h1v1h-1zM0 28h1v1h-1zM1 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM15 28h1v1h-1zM16 28h1v1h-1zM17 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM21 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1z" fill="#111"/></svg></div>
@@ -403,13 +417,34 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
 <section id="about">
   <div class="wrap">
     <div class="eyebrow" data-i18n="e1">01 — Manifesto</div>
-    <p class="big" id="manifesto" data-i18n="manifesto">I create strategic, <span class="hl">user-centric</span> solutions that lift the overall user experience. I take ideas with a <span class="hl">purpose</span> and make them real — in turbulent, multi-stakeholder environments, with steady delivery, clear decisions, and a <span class="hl">UX-first</span> mindset. AI is my <span class="hl">co-pilot</span> — from the first idea to a working prototype to a shipped product.</p>
-    <p class="edge" data-i18n="edge">Where others see separate disciplines, I see <em>one system</em>: the service, the strategy, the technology and the people who use it.</p>
+    <p class="big" id="manifesto" data-i18n="manifesto">I lead <span class="hl">complex, cross-functional</span> projects from the first, unclear need to reliable delivery. I translate business and technical requirements into <span class="hl">clear deliverables</span>, keep schedules, risks and costs visible, and keep customers and teams informed — in turbulent, multi-stakeholder environments. I have prepared <span class="hl">government and public tenders</span> and delivered for <span class="hl">NATO</span> and the government protocol service. I keep improving <span class="hl">the way we work</span>, and AI is my <span class="hl">co-pilot</span>.</p>
+    <p class="edge" data-i18n="edge">Where others see separate disciplines, I see <em>one system</em>: the customer’s mission, the platform, the data and the people who use them.</p>
     <div class="stats"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ee6a0"/><stop offset="1" stop-color="#4da3ff"/></linearGradient></defs></svg>
-      <div class="stat"><div class="ring"><svg viewBox="0 0 150 150" aria-hidden="true"><circle class="track" cx="75" cy="75" r="70"/><circle class="arc" cx="75" cy="75" r="70"/></svg><div><b data-count="12">0</b><span class="u" data-i18n="s1u">yrs</span></div></div><span class="lbl" data-i18n="s1">in travel, mobility &amp; user experience</span></div>
-      <div class="stat"><div class="ring"><svg viewBox="0 0 150 150" aria-hidden="true"><circle class="track" cx="75" cy="75" r="70"/><circle class="arc" cx="75" cy="75" r="70"/></svg><div><b data-count="150">0</b><span class="u" data-i18n="s2u">vehicles</span></div></div><span class="lbl" data-i18n="s2">luxury fleet managed &amp; optimised</span></div>
-      <div class="stat"><div class="ring"><svg viewBox="0 0 150 150" aria-hidden="true"><circle class="track" cx="75" cy="75" r="70"/><circle class="arc" cx="75" cy="75" r="70"/></svg><div><b data-count="9">0</b><span class="u" data-i18n="s3u">products</span></div></div><span class="lbl" data-i18n="s3">in the Nevron &amp; Streamron suite I manage</span></div>
+      <div class="stat"><div class="ring"><svg viewBox="0 0 150 150" aria-hidden="true"><circle class="track" cx="75" cy="75" r="70"/><circle class="arc" cx="75" cy="75" r="70"/></svg><div><b data-count="12">0</b><span class="u" data-i18n="s1u">yrs</span></div></div><span class="lbl" data-i18n="s1">in demanding, customer-facing operations</span></div>
+      <div class="stat"><div class="ring"><svg viewBox="0 0 150 150" aria-hidden="true"><circle class="track" cx="75" cy="75" r="70"/><circle class="arc" cx="75" cy="75" r="70"/></svg><div><b data-count="150">0</b><span class="u" data-i18n="s2u">vehicles</span></div></div><span class="lbl" data-i18n="s2">fleet run, purchased &amp; optimised</span></div>
+      <div class="stat"><div class="ring"><svg viewBox="0 0 150 150" aria-hidden="true"><circle class="track" cx="75" cy="75" r="70"/><circle class="arc" cx="75" cy="75" r="70"/></svg><div><b data-count="9">0</b><span class="u" data-i18n="s3u">products</span></div></div><span class="lbl" data-i18n="s3">platform products I manage today</span></div>
       <div class="stat"><div class="ring"><svg viewBox="0 0 150 150" aria-hidden="true"><circle class="track" cx="75" cy="75" r="70"/><circle class="arc" cx="75" cy="75" r="70"/></svg><div><b data-count="5">0</b><span class="u" data-i18n="s4u">AI tools</span></div></div><span class="lbl" data-i18n="s4">in my daily workflow</span></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- MISSION FIT -->
+<section id="fit">
+  <div class="wrap">
+    <div class="eyebrow">02 — Mission fit</div>
+    <h2>Your <em>mission</em>, my track record.</h2>
+    <p class="fit-intro">Program Manager · Global Professional Services · Planet. What the role asks for, and where I already do it.</p>
+    <div class="fit">
+      <div class="fit-row"><span class="fit-n">01</span><div class="fit-need">Proposals for government customers</div><div class="fit-have">Government tenders in business aviation at Elit’avia, public tenders at GoGreen, and public tenders at Nevron today.</div></div>
+      <div class="fit-row"><span class="fit-n">02</span><div class="fit-need">Defence &amp; government environment</div><div class="fit-have">At GoGreen I led the NATO conference project, keeping many parallel workstreams moving with every dependency visible, and worked for the government protocol service.</div></div>
+      <div class="fit-row"><span class="fit-n">03</span><div class="fit-need">Drive complex, cross-functional projects</div><div class="fit-have">I lead complex projects for hotels and cruise ships from kickoff to go-live, coordinating development, operations and client teams.</div></div>
+      <div class="fit-row"><span class="fit-n">04</span><div class="fit-need">Define scope, objectives and success metrics</div><div class="fit-have">I turn ambiguous needs into executable scope through stakeholder alignment, with agreed success criteria from the start.</div></div>
+      <div class="fit-row"><span class="fit-n">05</span><div class="fit-need">Translate business &amp; technical requirements</div><div class="fit-have">Workshops with clients and engineers, then user journeys, prototypes and a prioritised backlog that developers can build.</div></div>
+      <div class="fit-row"><span class="fit-n">06</span><div class="fit-need">Schedules, risks and budget</div><div class="fit-have">Several projects run in parallel; I track risks and issues and escalate early. At GoGreen I ran vehicle purchasing for a 100–150 vehicle fleet.</div></div>
+      <div class="fit-row"><span class="fit-n">07</span><div class="fit-need">Consistent updates to customers &amp; stakeholders</div><div class="fit-have">Traceable delivery in Jira, Monday and Confluence, and regular updates so nobody is surprised.</div></div>
+      <div class="fit-row"><span class="fit-n">08</span><div class="fit-need">Platform &amp; integration understanding</div><div class="fit-have">Product manager for 9 platform products: IPTV, mobile, digital signage, casting, and the Streamron headend, gateway, VOD and transcoder.</div></div>
+      <div class="fit-row"><span class="fit-n">09</span><div class="fit-need">Continuous improvement</div><div class="fit-have">I optimised the sales process at Elit’avia, made the GoGreen fleet leaner, and today use AI to shorten the path from idea to working prototype.</div></div>
     </div>
   </div>
 </section>
@@ -417,7 +452,7 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
 <!-- JOURNEY -->
 <section id="journey">
   <div class="wrap">
-    <div class="eyebrow" data-i18n="e2">02 — Experience</div>
+    <div class="eyebrow" data-i18n="e2">03 — Experience</div>
     <h2 data-i18n="h2a">The itinerary, <em>latest first</em>.</h2>
     <div class="legs"><span data-i18n="leg1">2020 — Hotels &amp; cruise ships</span><span data-i18n="leg2">2017 — Ground mobility</span><span data-i18n="leg3">2014 — Business aviation</span></div>
     <div class="journey" id="jwrap">
@@ -431,18 +466,19 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
         <div class="main">
           <div class="ph" data-i18n="m3">Mission 03 · Current</div>
           <div class="route-code"><b>2020</b><span class="dash"></span><b data-i18n="now">Now</b></div>
-          <h3 data-i18n="j3t">Product | Project Manager</h3>
+          <h3 data-i18n="j3t">Project | Product Manager</h3>
           <div class="co" data-i18n="j3c">Nevron d.o.o. · Škofja Loka — hospitality &amp; maritime user experience</div>
           <ul data-i18n="j3b">
-            <li><strong>AI-first way of working</strong> — AI is my everyday assistant in product planning, prototyping and development.</li>
-            <li><strong>Product manager for the whole suite</strong> — 9 products across Nevron and Streamron: NevronCore, IPTV, Mobile, Digital Signage, Cast, and the Streamron headend, gateway, VOD and transcoder.</li>
-            <li><strong>Lead software products end to end</strong> for hotels and cruise ships — from requirements to release.</li>
             <li><strong>Lead complex projects</strong> for hotels and cruise ships, from kickoff to go-live, coordinating development, operations and client teams.</li>
-            <li><strong>Turn ambiguous needs into executable scope</strong> through stakeholder alignment.</li>
             <li><strong>Run several projects in parallel</strong>, tracking risks and issues and escalating early, so delivery stays predictable.</li>
+            <li><strong>Public tenders</strong> — prepare tender responses for public-sector customers.</li>
+            <li><strong>Turn ambiguous needs into executable scope</strong> through stakeholder alignment.</li>
             <li><strong>Facilitate workshops</strong> with clients and internal teams for requirements, alignment and validation.</li>
-            <li><strong>UX-first framing and validation</strong> — flows and prototypes in Figma, FigJam and Miro.</li>
             <li><strong>Traceable delivery</strong> in Jira, Monday and Confluence — priorities, decisions, handovers.</li>
+            <li><strong>Product manager for the whole suite</strong> — 9 platform products across Nevron and Streamron: NevronCore, IPTV, Mobile, Digital Signage, Cast, and the Streamron headend, gateway, VOD and transcoder.</li>
+            <li><strong>Lead software products end to end</strong> — from requirements to release.</li>
+            <li><strong>AI-first way of working</strong> — AI is my everyday assistant in planning, prototyping and development.</li>
+            <li><strong>UX-first framing and validation</strong> — flows and prototypes in Figma, FigJam and Miro.</li>
           </ul>
           <dl class="meta"><div><dt data-i18n="base">Base</dt><dd>Škofja Loka</dd></div><div><dt data-i18n="dom">Domain</dt><dd data-i18n="j3d">Hotels &amp; cruise ships</dd></div><div><dt>Status</dt><dd class="live" data-i18n="orbit">In orbit</dd></div></dl>
         </div>
@@ -455,12 +491,14 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
           <h3 data-i18n="j2t">Product &amp; Fleet Manager</h3>
           <div class="co" data-i18n="j2c">GoGreen (Ekoturizem d.o.o.) · Ljubljana — eco-tourism</div>
           <ul data-i18n="j2b">
+            <li><strong>Led the NATO conference project</strong>, keeping many parallel workstreams moving with every dependency visible.</li>
+            <li><strong>Worked for the government protocol service</strong>.</li>
+            <li><strong>Prepared public tenders</strong>.</li>
+            <li><strong>Solved complex issues and complications on the spot</strong>, in the middle of live events and situations.</li>
             <li><strong>Ran a fleet of 100–150 luxury vehicles</strong> and made it leaner.</li>
             <li><strong>Managed vehicle purchasing end to end</strong> — selection, negotiation and everything that comes with bringing a vehicle into the fleet.</li>
+            <li><strong>Aligned all ends of the business</strong> — travel agencies, event organisers, partners and the team.</li>
             <li><strong>Launched new products</strong> in chauffeur services and vehicle rental.</li>
-            <li><strong>Led large projects such as a NATO conference</strong>, keeping many parallel workstreams moving with every dependency visible.</li>
-            <li><strong>Solved complex issues and complications on the spot</strong>, in the middle of live events and situations.</li>
-            <li><strong>Aligned all ends of the business</strong> — travel agencies, event organisers and the team.</li>
           </ul>
           <dl class="meta"><div><dt data-i18n="base">Base</dt><dd>Ljubljana</dd></div><div><dt data-i18n="dom">Domain</dt><dd data-i18n="j2d">Eco-tourism &amp; mobility</dd></div><div><dt>Status</dt><dd data-i18n="done">Mission complete</dd></div></dl>
         </div>
@@ -473,6 +511,7 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
           <h3 data-i18n="j1t">Charter Sales Professional</h3>
           <div class="co" data-i18n="j1c">Elit'avia · Ljubljana — business aviation</div>
           <ul data-i18n="j1b">
+            <li><strong>Government tenders</strong> in business aviation.</li>
             <li><strong>Complex charter calculations</strong> and route &amp; service planning — exact, under time pressure.</li>
             <li><strong>New approaches to passenger satisfaction</strong> in one of the most demanding sectors there is.</li>
             <li><strong>Worked with international brokers &amp; agencies</strong> to align needs, limits and delivery.</li>
@@ -488,14 +527,14 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
 <!-- HOW I WORK -->
 <section id="how">
   <div class="wrap">
-    <div class="eyebrow" data-i18n="e7">03 — How I work</div>
+    <div class="eyebrow" data-i18n="e7">04 — How I work</div>
     <h2 data-i18n="h2f">From <em>fog</em> to launch.</h2>
     <div class="how" id="howGrid">
       <div class="how-line" aria-hidden="true"><i id="howFill"></i></div>
-      <article class="step" data-i18n="hw1"><span class="num">01</span><h3>Discover</h3><p>Understand the problem before defining the solution: users, stakeholders, constraints and business goals.</p><div class="ex"><span>In practice</span>Stakeholder interviews and user research, consolidated into personas, a pain-point map and agreed success criteria.</div></article>
-      <article class="step" data-i18n="hw2"><span class="num">02</span><h3>Frame</h3><p>Translate insights into a prioritised, executable scope with explicit trade-offs and measurable outcomes.</p><div class="ex"><span>In practice</span>Problem statements, user journeys and a prioritised backlog (MoSCoW, impact vs. effort).</div></article>
-      <article class="step" data-i18n="hw3"><span class="num">03</span><h3>Prototype</h3><p>Make it real early. AI-assisted HTML prototypes turn an idea into a working screen in hours, not weeks.</p><div class="ex"><span>In practice</span>Interactive HTML prototypes generated with AI and run locally, refined with stakeholders and tested with users before engineering capacity is committed.</div></article>
-      <article class="step" data-i18n="hw4"><span class="num">04</span><h3>Deliver</h3><p>Predictable delivery through clear priorities, transparent progress and close work with engineering.</p><div class="ex"><span>In practice</span>The validated prototype is broken down into tasks in a task-management tool and built together with backend and frontend developers, or I build it myself with AI tools. Stakeholders get regular updates.</div></article>
+      <article class="step" data-i18n="hw1"><span class="num">01</span><h3>Discover</h3><p>Understand the mission before defining the solution: customer needs, stakeholders, constraints and success metrics.</p><div class="ex"><span>In practice</span>Stakeholder interviews and workshops, consolidated into goals, a pain-point map and agreed success criteria.</div></article>
+      <article class="step" data-i18n="hw2"><span class="num">02</span><h3>Scope</h3><p>Turn requirements into clear deliverables, a realistic schedule and visible risks, with explicit trade-offs.</p><div class="ex"><span>In practice</span>Scope statement, milestones, a prioritised backlog (MoSCoW, impact vs. effort) and a living risk and issue log.</div></article>
+      <article class="step" data-i18n="hw3"><span class="num">03</span><h3>Validate</h3><p>Make it real early, so customers and engineers agree on the same thing before capacity is committed.</p><div class="ex"><span>In practice</span>Interactive prototypes, generated with AI in hours and reviewed with stakeholders and users.</div></article>
+      <article class="step" data-i18n="hw4"><span class="num">04</span><h3>Deliver &amp; improve</h3><p>Predictable delivery through clear priorities, regular updates and close work with engineering, then measure and improve.</p><div class="ex"><span>In practice</span>Tasks in Jira or Monday, regular status updates to customers and stakeholders, and a look back after each delivery to improve the next one.</div></article>
     </div>
   </div>
 </section>
@@ -503,13 +542,13 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
 <!-- TOOLKIT -->
 <section id="kit">
   <div class="wrap">
-    <div class="eyebrow" data-i18n="e3">04 — Toolkit</div>
+    <div class="eyebrow" data-i18n="e3">05 — Toolkit</div>
     <h2 data-i18n="h2b">What I <em>bring</em> on board.</h2>
     <div class="kit">
       <div class="box"><h4 data-i18n="k1">Core competencies</h4><div class="chips">
-        <span class="chip" data-i18n="c1">Product creation</span><span class="chip" data-i18n="c2">End-to-end delivery</span><span class="chip" data-i18n="c3">UX-first problem framing</span>
-        <span class="chip" data-i18n="c4">Stakeholder alignment</span><span class="chip" data-i18n="c5">Cross-functional coordination</span><span class="chip" data-i18n="c6">Prototyping &amp; flows</span>
-        <span class="chip" data-i18n="c7">Workshop facilitation</span><span class="chip" data-i18n="c8">Risk &amp; issue tracking</span><span class="chip" data-i18n="c9">Multi-project prioritisation</span>
+        <span class="chip">Government &amp; public tenders</span><span class="chip" data-i18n="c1">Program &amp; project delivery</span><span class="chip" data-i18n="c2">Scope &amp; schedule management</span><span class="chip" data-i18n="c3">Requirements translation</span>
+        <span class="chip" data-i18n="c4">Stakeholder alignment</span><span class="chip" data-i18n="c5">Cross-functional coordination</span><span class="chip" data-i18n="c6">Process improvement</span>
+        <span class="chip" data-i18n="c7">Workshop facilitation</span><span class="chip" data-i18n="c8">Risk &amp; issue management</span><span class="chip" data-i18n="c9">Multi-project prioritisation</span><span class="chip">Partner &amp; vendor coordination</span><span class="chip">Platform &amp; integrations</span>
       </div></div>
       <div class="box"><h4 data-i18n="k2">Human side</h4><div class="chips">
         <span class="chip" data-i18n="c10">Creative problem solving</span><span class="chip" data-i18n="c11">Analytical thinking</span><span class="chip" data-i18n="c12">Communication &amp; leadership</span>
@@ -528,7 +567,7 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
 <!-- EDUCATION -->
 <section id="education">
   <div class="wrap">
-    <div class="eyebrow" data-i18n="e4">05 — Education</div>
+    <div class="eyebrow" data-i18n="e4">06 — Education</div>
     <h2 data-i18n="h2c">Stamps in the <em>passport</em>.</h2>
     <div class="passport">
       <div class="stamp" data-i18n="st1"><small>Ljubljana · SI</small><b>MSc Business Logistics</b><em>Faculty of Economics</em><span class="yr">2012–14</span></div>
@@ -546,7 +585,7 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
 <!-- VALUES -->
 <section id="values">
   <div class="wrap">
-    <div class="eyebrow" data-i18n="e5">06 — Values</div>
+    <div class="eyebrow" data-i18n="e5">07 — Values</div>
     <h2 data-i18n="h2d">The stars I <em>navigate</em> by.</h2>
     <div class="sky" id="vsky"><canvas id="cons" aria-hidden="true"></canvas></div>
     <p class="print-only" id="printValues"></p>
@@ -557,8 +596,8 @@ kbd{border:1px solid var(--line2);border-radius:4px;padding:1px 6px;color:var(--
 <!-- CONTACT -->
 <section id="contact">
   <div class="wrap">
-    <div class="eyebrow" data-i18n="e6">07 — Contact</div>
-    <h2 data-i18n="h2e">Next <em>departure</em>?</h2>
+    <div class="eyebrow" data-i18n="e6">08 — Contact</div>
+    <h2 data-i18n="h2e">Next <em>orbit</em>?</h2>
     <div class="board" aria-label="Departure board">
       <div class="head"><span data-i18n="bh1">TIME</span><span data-i18n="bh2">DESTINATION</span><span>STATUS</span></div>
       <div class="brow"><span class="t" data-i18n="bnext">NEXT</span><div class="flap" id="next"></div><span class="status blink" data-i18n="bs1">BOARDING</span></div>
@@ -687,10 +726,10 @@ const SL = {
  "html": "↓ Shrani kot HTML"
 };
 const TXT = {
-  en: { title: 'Gregor Skok — Product Creator', copied: '✓ Email copied — talk soon', lift: '🚀 Lift-off', saved: '✓ CV saved as HTML', light: 'Light mode', dark: 'Dark mode',
-        rot: ['products people love', 'executable scope', 'clear decisions', 'better user experiences'],
+  en: { title: 'Gregor Skok — Program Manager', copied: '✓ Email copied — talk soon', lift: '🚀 Lift-off', saved: '✓ CV saved as HTML', light: 'Light mode', dark: 'Dark mode',
+        rot: ['clear deliverables', 'programs that land', 'scalable processes', 'missions delivered'],
         values: ['Family', 'Integrity', 'Growth', 'Development', 'Responsibility', 'Honesty', 'Compassion', 'Empathy', 'Adaptability', 'Flexibility'],
-        board: ['USER EXPERIENCE', 'LUXURY MOBILITY', 'BUSINESS AVIATION'], next: ['YOUR TEAM', 'YOUR PRODUCT', 'YOUR NEXT LAUNCH'] },
+        board: ['USER EXPERIENCE', 'LUXURY MOBILITY', 'BUSINESS AVIATION'], next: ['PLANET', 'YOUR NEXT MISSION', 'PRO SERVICES'] },
   sl: {"title":"Gregor Skok · Ustvarjalec produktov","copied":"✓ E-naslov je kopiran. Se kmalu slišimo!","saved":"✓ Življenjepis je shranjen kot HTML","lift":"🚀 Vzlet","light":"Svetli način","dark":"Temni način","rot":["produkte, ki jih ljudje vzljubijo","delujoče rešitve","jasne odločitve","boljšo izkušnjo uporabnikov"],"values":["Družina","Integriteta","Rast","Razvoj","Odgovornost","Iskrenost","Sočutje","Empatija","Prilagodljivost","Fleksibilnost"],"board":["IZKUŠNJA UPORABNIKOV","DOVRŠENA MOBILNOST","POSLOVNO LETALSTVO"],"next":["VAŠA EKIPA","VAŠ PRODUKT","VAŠA NASLEDNJA VIZIJA"]},
 };
 const EN = {}; $$('[data-i18n]').forEach(el => EN[el.dataset.i18n] = el.innerHTML);
@@ -699,7 +738,7 @@ const T = () => TXT[LANG];
 const onLang = [];   // modules register a re-render here
 
 function setLang(l) {
-  LANG = l; document.documentElement.lang = l; store.set('cv-lang', l); document.title = T().title;
+  LANG = l; document.documentElement.lang = l; document.title = T().title;
   $$('[data-i18n]').forEach(el => { const v = (l === 'sl' ? SL : EN)[el.dataset.i18n]; if (v != null) el.innerHTML = v; });
   $('#langSeg').dataset.l = l;
   $$('#langSeg button').forEach(b => { const on = b.dataset.l === l; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
@@ -760,19 +799,40 @@ function how() {
 }
 addEventListener('scroll', onScroll, { passive: true });
 
-/* ---------- HERO sky: city lights that link up near the cursor ---------- */
+/* ---------- HERO: the star field, and Earth from orbit with a constellation that images it ---------- */
 (() => {
-  const c = $('#sky'), x = c.getContext('2d'); let W, H, pts = [], m = { x: -1e4, y: -1e4 };
+  const c = $('#sky'), x = c.getContext('2d'), dpr = devicePixelRatio || 1;
+  let W, H, cx, cy, R, pts = [], m = { x: -1e4, y: -1e4 }, mt = 0, tilt = .38;
+  const TRAIL = 5200;          // ms an imaged strip stays visible
+  // near-polar (sun-synchronous-like) orbits, spread around the planet
+  const sats = Array.from({ length: 7 }, (_, i) => {
+    const raan = i / 7 * Math.PI, inc = (97 + (i % 3) * 2) * Math.PI / 180;
+    const n = [Math.sin(inc) * Math.sin(raan), Math.cos(inc), -Math.sin(inc) * Math.cos(raan)];
+    const a = [Math.cos(raan), 0, Math.sin(raan)];
+    const b = [n[1] * a[2] - n[2] * a[1], n[2] * a[0] - n[0] * a[2], n[0] * a[1] - n[1] * a[0]];
+    return { a, b, u: Math.random() * 6.28, sp: .0065 + i * .0003, alt: 1.12 + (i % 2) * .06, trail: [] };
+  });
   function size() {
-    W = c.width = c.offsetWidth * devicePixelRatio; H = c.height = c.offsetHeight * devicePixelRatio;
-    const n = Math.min(140, Math.floor(W * H / (14000 * devicePixelRatio * devicePixelRatio)));
+    W = c.width = c.offsetWidth * dpr; H = c.height = c.offsetHeight * dpr;
+    const narrow = c.offsetWidth < 760;
+    R = narrow ? W * .42 : Math.min(W * .17, H * .3);
+    cx = narrow ? W * .62 : W * .82; cy = narrow ? H * .97 : H * .5;
+    const n = Math.min(140, Math.floor(W * H / (14000 * dpr * dpr)));
     pts = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25, r: Math.random() * 1.6 + .4, a: Math.random() < .12 }));
   }
-  c.parentElement.addEventListener('pointermove', e => { const b = c.getBoundingClientRect(); m.x = (e.clientX - b.left) * devicePixelRatio; m.y = (e.clientY - b.top) * devicePixelRatio; });
-  c.parentElement.addEventListener('pointerleave', () => m.x = m.y = -1e4);
-  const D = 130 * devicePixelRatio, M = 220 * devicePixelRatio;
-  function tick() {
-    x.clearRect(0, 0, W, H);
+  c.parentElement.addEventListener('pointermove', e => { const bb = c.getBoundingClientRect(); m.x = (e.clientX - bb.left) * dpr; m.y = (e.clientY - bb.top) * dpr; mt = (e.clientY - bb.top) / bb.height - .5; });
+  c.parentElement.addEventListener('pointerleave', () => { m.x = m.y = -1e4; mt = 0; });
+  const D = 130 * dpr, M = 220 * dpr;
+
+  let rot = 0;
+  const view = (X, Y, Z) => { const ct = Math.cos(tilt), st = Math.sin(tilt); return [X, Y * ct - Z * st, Y * st + Z * ct]; };
+  const fromLL = (lat, lon) => { const cl = Math.cos(lat), l = lon + rot; return view(cl * Math.sin(l), Math.sin(lat), cl * Math.cos(l)); };
+  const scr = v => [cx + R * v[0], cy - R * v[1]];
+  const hidden = v => v[2] < 0 && Math.hypot(v[0], v[1]) < 1;
+  const unit = (s, u) => [0, 1, 2].map(j => s.a[j] * Math.cos(u) + s.b[j] * Math.sin(u));
+  const lit = w => [Math.asin(w[1]), Math.atan2(w[0], w[2]) - rot];     // world unit vector -> earth-fixed lat/lon
+
+  function stars() {
     for (const p of pts) {
       if (!RM) { p.x += p.vx; p.y += p.vy; }
       if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1;
@@ -786,10 +846,76 @@ addEventListener('scroll', onScroll, { passive: true });
         x.lineWidth = near ? 1.2 : .6; x.beginPath(); x.moveTo(a.x, a.y); x.lineTo(b.x, b.y); x.stroke();
       }
     }
-    for (const p of pts) { x.fillStyle = p.a ? '#4da3ff' : `rgba(${STAR},.8)`; x.beginPath(); x.arc(p.x, p.y, p.r * devicePixelRatio, 0, 7); x.fill(); }
+    for (const p of pts) { x.fillStyle = p.a ? '#4da3ff' : `rgba(${STAR},.8)`; x.beginPath(); x.arc(p.x, p.y, p.r * dpr, 0, 7); x.fill(); }
+  }
+
+  function tick(t) {
+    const light = parseInt(STAR) < 128;
+    if (!RM) rot += .0045;
+    tilt += ((.38 + mt * .25) - tilt) * .04;
+    x.clearRect(0, 0, W, H);
+    stars();
+    // atmosphere glow
+    let g = x.createRadialGradient(cx, cy, R * .96, cx, cy, R * 1.25);
+    g.addColorStop(0, light ? 'rgba(31,111,214,.32)' : 'rgba(77,163,255,.42)'); g.addColorStop(1, 'rgba(77,163,255,0)');
+    x.fillStyle = g; x.beginPath(); x.arc(cx, cy, R * 1.25, 0, 7); x.fill();
+    // planet body: day side upper left, night side lower right
+    g = x.createRadialGradient(cx - R * .45, cy - R * .5, R * .1, cx, cy, R);
+    if (light) { g.addColorStop(0, '#eaf2fd'); g.addColorStop(1, '#b9cde6'); }
+    else { g.addColorStop(0, '#163055'); g.addColorStop(.55, '#0c1a30'); g.addColorStop(1, '#060b14'); }
+    x.fillStyle = g; x.beginPath(); x.arc(cx, cy, R, 0, 7); x.fill();
+
+    // graticule
+    x.lineWidth = .7 * dpr; x.strokeStyle = light ? 'rgba(31,111,214,.22)' : 'rgba(125,211,252,.15)';
+    const line = ps => { x.beginPath(); let on = false; for (const v of ps) { if (v[2] > 0) { const [px, py] = scr(v); on ? x.lineTo(px, py) : x.moveTo(px, py); on = true; } else on = false; } x.stroke(); };
+    for (let la = -60; la <= 60; la += 30) { const p = []; for (let lo = 0; lo <= 360; lo += 5) p.push(fromLL(la * Math.PI / 180, lo * Math.PI / 180)); line(p); }
+    for (let lo = 0; lo < 360; lo += 20) { const p = []; for (let la = -90; la <= 90; la += 5) p.push(fromLL(la * Math.PI / 180, lo * Math.PI / 180)); line(p); }
+
+    // imaged strips: one smooth ribbon per satellite, fading along its length
+    x.lineCap = 'round'; x.lineJoin = 'round';
+    for (const s of sats) {
+      while (s.trail.length && t - s.trail[0].t > TRAIL) s.trail.shift();
+      for (let k = 1; k < s.trail.length; k++) {
+        const p0 = s.trail[k - 1], p1 = s.trail[k], v0 = fromLL(p0.la, p0.lo), v1 = fromLL(p1.la, p1.lo);
+        if (v0[2] <= 0 || v1[2] <= 0) continue;
+        const age = RM ? k / s.trail.length : 1 - (t - p1.t) / TRAIL, edge = Math.min(v0[2], v1[2]);   // dimmer near the limb
+        const [ax, ay] = scr(v0), [bx, by] = scr(v1);
+        x.strokeStyle = light ? `rgba(11,154,104,${age * .55 * (.4 + .6 * edge)})` : `rgba(62,230,160,${age * .6 * (.4 + .6 * edge)})`;
+        x.lineWidth = R * .045 * (.5 + .5 * edge); x.beginPath(); x.moveTo(ax, ay); x.lineTo(bx, by); x.stroke();
+      }
+    }
+
+    // satellites and orbits
+    for (const s of sats) {
+      if (!RM) s.u += s.sp;
+      const w = unit(s, s.u);
+      if (!RM || !s.trail.length) s.trail.push({ ...(([la, lo]) => ({ la, lo }))(lit(w)), t });
+      x.strokeStyle = light ? 'rgba(31,111,214,.16)' : 'rgba(77,163,255,.15)'; x.lineWidth = .8 * dpr; x.setLineDash([2 * dpr, 5 * dpr]);
+      x.beginPath(); let on = false;
+      for (let k = 0; k <= 96; k++) { const q = unit(s, k / 96 * 6.283), v = view(q[0] * s.alt, q[1] * s.alt, q[2] * s.alt); if (!hidden(v)) { const [px, py] = scr(v); on ? x.lineTo(px, py) : x.moveTo(px, py); on = true; } else on = false; }
+      x.stroke(); x.setLineDash([]);
+      const v = view(w[0] * s.alt, w[1] * s.alt, w[2] * s.alt), gnd = view(...w);
+      if (hidden(v)) continue;
+      const [sx, sy] = scr(v);
+      if (gnd[2] > 0) {
+        const [gx, gy] = scr(gnd), bg = x.createLinearGradient(sx, sy, gx, gy);
+        bg.addColorStop(0, 'rgba(62,230,160,.6)'); bg.addColorStop(1, 'rgba(62,230,160,0)');
+        x.strokeStyle = bg; x.lineWidth = 1.2 * dpr; x.beginPath(); x.moveTo(sx, sy); x.lineTo(gx, gy); x.stroke();
+      }
+      x.save(); x.translate(sx, sy);
+      x.fillStyle = light ? '#1f6fd6' : '#eef1f6'; x.fillRect(-2 * dpr, -1.5 * dpr, 4 * dpr, 3 * dpr);
+      x.fillStyle = light ? 'rgba(31,111,214,.7)' : 'rgba(77,163,255,.9)'; x.fillRect(-7 * dpr, -1 * dpr, 4 * dpr, 2 * dpr); x.fillRect(3 * dpr, -1 * dpr, 4 * dpr, 2 * dpr);
+      x.restore();
+    }
     requestAnimationFrame(tick);
   }
-  size(); addEventListener('resize', size); tick();
+  size(); addEventListener('resize', size);
+  // start with the recent strips already imaged, so they are there from the first frame
+  const t0 = performance.now(), steps = RM ? 70 : Math.floor(TRAIL / 16);
+  for (const s of sats) for (let k = steps; k >= 1; k--) {
+    const [la, lo] = lit(unit(s, s.u - k * s.sp)); s.trail.push({ la, lo: lo + (RM ? 0 : k * .0045), t: t0 - k * 16 });
+  }
+  requestAnimationFrame(tick);
 })();
 
 /* ---------- rotating phrase: typewriter, and the line never wraps ---------- */
@@ -934,7 +1060,7 @@ $('#saveHtml').addEventListener('click', async () => {
     html = html.split(needle).join('src="' + url + '"');
   } catch (e) {}
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([html], { type: 'text/html' })); a.download = 'Gregor-Skok-CV.html';
+  a.href = URL.createObjectURL(new Blob([html], { type: 'text/html' })); a.download = 'Gregor-Skok-CV-Planet.html';
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   toast(T().saved);
 });
